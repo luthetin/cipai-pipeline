@@ -1,0 +1,23 @@
+{
+  "_说明": "本地生图提示词模板（ComfyUI + playground-v2.5）。仅当没有用户提供的图片时使用。",
+  "_实测结论": {
+    "底模": "playground-v2.5-1024px-aesthetic.fp16.safetensors（本机审美最佳；juggernaut 偏摄影、waiIllustrious 是二次元，都不合适）",
+    "采样": "30 步 / CFG 3.0 / dpmpp_2m + karras",
+    "分辨率": "1536x864（再裁到 1920x1077）",
+    "只用一张": "全片铺同一张背景，不要频繁切换",
+    "题材": "自然景观为主，古建筑只做远景小点（作者明确偏好）"
+  },
+
+  "positive": "厚涂油画，列宾式笔触，全程调色刀刮出厚颜料块，任何地方都不许有平滑过渡，{SUBJECT}，色彩浓郁而高级不艳俗，明度高，远处山脊上有一座极小的古建筑剪影作点缀，云雾流动，画面有厚度和肌理感，电影级构图，横向全景",
+
+  "negative": "digital art, anime, 3d render, smooth gradient, soft blur, plastic look, oversaturated, neon, calligraphy, chinese characters, seal, stamp, signature, watermark, text, frame, border",
+
+  "SUBJECT_可选": [
+    "一条大江穿过险峻峡谷，两岸峭壁，晨雾未散",
+    "雨后青灰色的连绵群山，云海翻涌，一线天光",
+    "深秋的江面，芦苇荡与远山，夕阳压低",
+    "夜色中的山峦与一轮冷月，云层厚重"
+  ],
+
+  "_为什么负面词必须写死": "不写就会冒出假书法印章、塑料感、艳俗配色——这三样在实测里反复出现"
+}
