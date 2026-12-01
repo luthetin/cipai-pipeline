@@ -91,7 +91,7 @@ python scripts/verify_draft.py <草稿名> --subs 贺新郎-字幕表-对齐.jso
 | 18 期的语料、文献包、成片、音频 | 体积大，且含第三方文本与个人素材 |
 | TTS 模型与音色样本 | 涉及声音权与模型许可，自行接入 |
 
-草稿写入用的是 [pyJianYingDraft](https://github.com/xiaoyiv/pyJianYingDraft)（Apache-2.0），
+草稿写入用的是 `pyJianYingDraft`（Apache-2.0；上游有多个维护分支，例如 [Guanyixuan](https://github.com/GuanYixuan/pyJianYingDraft) 与 [aoguai](https://github.com/aoguai/pyJianYingDraft) 的版本，本仓不附带、也不绑定具体分支），
 本仓库只负责**内容、版式、时间轴与验收**，不重复实现那层。
 
 ---
